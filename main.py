@@ -1,7 +1,13 @@
+"""Menu dòng lệnh quản lý lịch khám: nhập, xuất và báo lỗi.
+
+Phần tìm kiếm và kiểm tra dữ liệu nằm trong lich_kham.py.
+"""
+
 from lich_kham import make_visits, check_doctor, visits_of, add_visit
 
 
 def show_menu():
+    """In các chức năng của chương trình."""
     print()
     print("===== TÂM ANH - LỊCH KHÁM TRONG NGÀY =====")
     print("1. Xem lịch khám")
@@ -11,11 +17,13 @@ def show_menu():
 
 
 def show_rows(rows, start):
+    """In từng lượt khám kèm vị trí của nó trong lịch; start là vị trí của dòng đầu tiên."""
     for k, (doctor, time, patient) in enumerate(rows, start):
         print("%d. %s | %s | %s" % (k, doctor, time, patient))
 
 
 def main():
+    """Lặp lại menu cho đến khi người dùng chọn Thoát."""
     visits = make_visits()
     while True:
         show_menu()

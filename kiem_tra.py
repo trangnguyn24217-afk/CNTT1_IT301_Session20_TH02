@@ -1,8 +1,11 @@
+import random
+import lich_kham
+from lich_kham import make_visits, check_doctor, check_patient, first_position, after_last, visits_of, add_visit
+
 import os as _os
 import subprocess as _sp
 import sys as _sys
 import threading as _threading
-
 
 def run_limited(task, seconds, message):
     box, errors = [], []
@@ -81,9 +84,6 @@ def no_scan(func, *words):
     for w in ("for ", "while ", " in ") + words:
         assert w not in src, f"không duyệt cả list ({w.strip()})"
 
-import random
-import lich_kham
-from lich_kham import make_visits, check_doctor, check_patient, first_position, after_last, visits_of, add_visit
 
 
 def check_positions():
